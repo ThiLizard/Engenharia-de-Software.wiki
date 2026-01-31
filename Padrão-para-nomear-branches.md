@@ -36,8 +36,8 @@ docs/guia-contribuicao
 
 Quando aplicável, incluir o identificador da issue ou ticket:
 
-feature/123-criar-tela-perfil
-bugfix/456-ajuste-header
+feature/123-criar-tela-perfil 
+bugfix/456-ajuste-header 
 
 
 ## Branches Principais
