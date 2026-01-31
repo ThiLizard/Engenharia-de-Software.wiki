@@ -2,7 +2,7 @@
 
 Este documento define o padrão para nomear branches no projeto, com o objetivo de manter organização, clareza e facilitar a colaboração do time.
 
-## Formato geral:
+## Formato geral
 
 > tipo/descricao-curta
 
