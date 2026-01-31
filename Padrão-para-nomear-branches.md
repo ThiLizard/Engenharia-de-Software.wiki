@@ -24,12 +24,12 @@ Este documento define o padrão para nomear branches no projeto, com o objetivo 
 
 ## Exemplos
 
-feature/login-com-google 
-bugfix/ajuste-validacao-email 
-hotfix/corrige-erro-pagamento 
-release/v1.2.0 
-chore/atualiza-dependencias 
-docs/guia-contribuicao 
+feature/login-com-google  
+bugfix/ajuste-validacao-email  
+hotfix/corrige-erro-pagamento  
+release/v1.2.0  
+chore/atualiza-dependencias  
+docs/guia-contribuicao  
 
 
 ## Integração com Issues
