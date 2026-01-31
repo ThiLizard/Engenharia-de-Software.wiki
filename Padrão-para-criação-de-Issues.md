@@ -45,22 +45,6 @@ A descrição deve conter, quando aplicável:
 - **Referências**: links, prints ou exemplos
 
 
-### Contexto
-
-Descrever o problema ou necessidade.
-
-
-### Objetivo
-
-Explicar o resultado esperado.
-
-
-### Critérios de Aceite
-
-* [ ] Critério 1
-* [ ] Critério 2
-
-
 ## Boas Práticas
 
 - Criar uma issue por tarefa ou problema
