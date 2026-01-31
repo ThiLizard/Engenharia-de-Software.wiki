@@ -24,8 +24,6 @@ Este documento define o padrão para nomear branches no projeto, com o objetivo 
 
 ## Exemplos
 
-Corretos:
-
 feature/login-com-google 
 bugfix/ajuste-validacao-email 
 hotfix/corrige-erro-pagamento 
